@@ -12,6 +12,7 @@ By [Shabbir Khan](https://github.com/shabbiryk), building Recallr and exploring 
 - [My GitHub](https://github.com/shabbiryk)
 ## notes
 
+- [2026-12-01: a timed-out call still has a claim on the budget](notes/2026-12-01-a-timeout-still-owns-the-budget.md) - a tested shared spend cap with pending reservations and late receipts.
 - [2026-11-30: a preview is not a budget decision](notes/2026-11-30-preview-is-a-control-boundary.md) - a tested gate between a cheap preview and a metered tool call.
 - [2026-11-29: a handoff is a control boundary, not a tool guardrail](notes/2026-11-29-handoff-is-a-control-boundary.md) - a tested authorization boundary for multi-agent workflows.
 - [2026-11-28: three citations can still be one source](notes/2026-11-28-citation-origins.md) - a tested fixture for counting underlying records in a diligence memo.
